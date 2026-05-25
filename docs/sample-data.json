@@ -1,0 +1,18 @@
+{
+  "books": [
+    { "title": "Clean Architecture", "author": "Robert C. Martin", "category": "Software Engineering", "isbn": "9780134494166" },
+    { "title": "Domain-Driven Design", "author": "Eric Evans", "category": "Software Engineering", "isbn": "9780321125217" },
+    { "title": "The Pragmatic Programmer", "author": "Andrew Hunt", "category": "Software Engineering", "isbn": "9780135957059" },
+    { "title": "Designing Data-Intensive Applications", "author": "Martin Kleppmann", "category": "Systems", "isbn": "9781449373320" },
+    { "title": "Refactoring", "author": "Martin Fowler", "category": "Software Engineering", "isbn": "9780134757599" },
+    { "title": "Sapiens", "author": "Yuval Noah Harari", "category": "History", "isbn": "9780062316097" },
+    { "title": "Atomic Habits", "author": "James Clear", "category": "Self-help", "isbn": "9780735211292" },
+    { "title": "Deep Work", "author": "Cal Newport", "category": "Productivity", "isbn": "9781455586691" }
+  ],
+  "borrowers": [
+    { "borrower_name": "Jane Doe", "email": "jane@example.com", "phone": "+1-555-010-2030" },
+    { "borrower_name": "John Smith", "email": "john@example.com", "phone": "+1-555-020-3040" },
+    { "borrower_name": "Aarav Singh", "email": "aarav@example.com", "phone": "+91-9876543210" },
+    { "borrower_name": "Mei Tanaka", "email": "mei@example.com", "phone": "+81-90-1234-5678" }
+  ]
+}

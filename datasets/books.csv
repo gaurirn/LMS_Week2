@@ -1,0 +1,56 @@
+title,author,category,isbn,availability_status
+The Hobbit,J.R.R. Tolkien,Fiction,9780001000001,available
+1984,George Orwell,Fiction,9780001000002,available
+To Kill a Mockingbird,Harper Lee,Fiction,9780001000003,available
+Pride and Prejudice,Jane Austen,Fiction,9780001000004,available
+The Great Gatsby,F. Scott Fitzgerald,Fiction,9780001000005,available
+Brave New World,Aldous Huxley,Fiction,9780001000006,available
+Fahrenheit 451,Ray Bradbury,Fiction,9780001000007,available
+Lord of the Flies,William Golding,Fiction,9780001000008,available
+Sapiens,Yuval Noah Harari,Non-Fiction,9780001000009,available
+Thinking Fast and Slow,Daniel Kahneman,Non-Fiction,9780001000010,available
+Outliers,Malcolm Gladwell,Non-Fiction,9780001000011,available
+Freakonomics,Steven Levitt,Non-Fiction,9780001000012,available
+Blink,Malcolm Gladwell,Non-Fiction,9780001000013,available
+The Tipping Point,Malcolm Gladwell,Non-Fiction,9780001000014,available
+The Power of Habit,Charles Duhigg,Non-Fiction,9780001000015,available
+A Brief History of Time,Stephen Hawking,Science,9780001000016,available
+The Selfish Gene,Richard Dawkins,Science,9780001000017,available
+Cosmos,Carl Sagan,Science,9780001000018,available
+The Gene,Siddhartha Mukherjee,Science,9780001000019,available
+Astrophysics for People in a Hurry,Neil deGrasse Tyson,Science,9780001000020,available
+The Body,Bill Bryson,Science,9780001000021,available
+Brief Answers to the Big Questions,Stephen Hawking,Science,9780001000022,available
+The Origin of Species,Charles Darwin,Science,9780001000023,available
+Guns Germs and Steel,Jared Diamond,History,9780001000024,available
+The Silk Roads,Peter Frankopan,History,9780001000025,available
+SPQR,Mary Beard,History,9780001000026,available
+A People's History of the United States,Howard Zinn,History,9780001000027,available
+The Rise and Fall of the Third Reich,William Shirer,History,9780001000028,available
+Civilization,Niall Ferguson,History,9780001000029,available
+The Crusades,Thomas Asbridge,History,9780001000030,available
+Clean Code,Robert C. Martin,Technology,9780001000031,available
+The Pragmatic Programmer,David Thomas,Technology,9780001000032,available
+Design Patterns,Gang of Four,Technology,9780001000033,available
+Introduction to Algorithms,Thomas Cormen,Technology,9780001000034,available
+The Mythical Man-Month,Frederick Brooks,Technology,9780001000035,available
+Code Complete,Steve McConnell,Technology,9780001000036,available
+You Don't Know JS,Kyle Simpson,Technology,9780001000037,available
+Python Crash Course,Eric Matthes,Technology,9780001000038,available
+Good to Great,Jim Collins,Business,9780001000039,available
+Zero to One,Peter Thiel,Business,9780001000040,available
+The Lean Startup,Eric Ries,Business,9780001000041,available
+Built to Last,Jim Collins,Business,9780001000042,available
+The Hard Thing About Hard Things,Ben Horowitz,Business,9780001000043,available
+Thinking in Bets,Annie Duke,Business,9780001000044,available
+Start with Why,Simon Sinek,Business,9780001000045,available
+Steve Jobs,Walter Isaacson,Biography,9780001000046,available
+Elon Musk,Ashlee Vance,Biography,9780001000047,available
+The Diary of a Young Girl,Anne Frank,Biography,9780001000048,available
+Long Walk to Freedom,Nelson Mandela,Biography,9780001000049,available
+Leonardo da Vinci,Walter Isaacson,Biography,9780001000050,available
+Atomic Habits,James Clear,Self-Help,9780001000051,available
+The 7 Habits of Highly Effective People,Stephen Covey,Self-Help,9780001000052,available
+How to Win Friends and Influence People,Dale Carnegie,Self-Help,9780001000053,available
+Deep Work,Cal Newport,Self-Help,9780001000054,available
+Man's Search for Meaning,Viktor Frankl,Self-Help,9780001000055,available

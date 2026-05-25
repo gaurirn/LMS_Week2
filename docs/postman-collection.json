@@ -1,0 +1,97 @@
+{
+  "info": {
+    "name": "Library Management System",
+    "_postman_id": "lms-collection-001",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Sample Postman collection for the Library Management System API."
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8000/api/v1" }
+  ],
+  "item": [
+    {
+      "name": "Books",
+      "item": [
+        { "name": "List books", "request": { "method": "GET", "url": "{{baseUrl}}/books?page=1&page_size=20" } },
+        { "name": "Get book by id", "request": { "method": "GET", "url": "{{baseUrl}}/books/1" } },
+        {
+          "name": "Create book",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/books",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"Clean Architecture\",\n  \"author\": \"Robert C. Martin\",\n  \"category\": \"Software Engineering\",\n  \"isbn\": \"9780134494166\"\n}" }
+          }
+        },
+        {
+          "name": "Update book",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/books/1",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"category\": \"Engineering\"\n}" }
+          }
+        },
+        { "name": "Delete book", "request": { "method": "DELETE", "url": "{{baseUrl}}/books/1" } }
+      ]
+    },
+    {
+      "name": "Borrowers",
+      "item": [
+        { "name": "List borrowers", "request": { "method": "GET", "url": "{{baseUrl}}/borrowers?page=1&page_size=20" } },
+        {
+          "name": "Create borrower",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/borrowers",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"borrower_name\": \"Jane Doe\",\n  \"email\": \"jane@example.com\",\n  \"phone\": \"+1-555-010-2030\"\n}" }
+          }
+        },
+        {
+          "name": "Update borrower",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/borrowers/1",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"phone\": \"+1-555-999-0000\"\n}" }
+          }
+        },
+        { "name": "Delete borrower", "request": { "method": "DELETE", "url": "{{baseUrl}}/borrowers/1" } }
+      ]
+    },
+    {
+      "name": "Transactions",
+      "item": [
+        {
+          "name": "Borrow",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/borrow",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"book_id\": 1,\n  \"borrower_id\": 1\n}" }
+          }
+        },
+        {
+          "name": "Return",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/return",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"transaction_id\": 1\n}" }
+          }
+        },
+        { "name": "List transactions", "request": { "method": "GET", "url": "{{baseUrl}}/transactions?page=1&page_size=20" } },
+        { "name": "Active loans only", "request": { "method": "GET", "url": "{{baseUrl}}/transactions?active_only=true" } }
+      ]
+    },
+    {
+      "name": "Search & Dashboard",
+      "item": [
+        { "name": "Search by keyword", "request": { "method": "GET", "url": "{{baseUrl}}/search?keyword=martin" } },
+        { "name": "Search by author", "request": { "method": "GET", "url": "{{baseUrl}}/search?author=evans" } },
+        { "name": "Dashboard stats", "request": { "method": "GET", "url": "{{baseUrl}}/dashboard/stats?recent_limit=5" } }
+      ]
+    }
+  ]
+}
